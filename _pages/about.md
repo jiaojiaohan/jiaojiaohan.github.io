@@ -27,8 +27,12 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+I am a research intern at UC San Diego, working with Prof. [Julian McAuley](https://cseweb.ucsd.edu/~jmcauley/) on interpretability and recommender systems. Previously, I worked with Prof. [Mengnan Du](https://mengnandu.com/) at the New Jersey Institute of Technology.
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+My research focuses on interpreting language models and developing agents to support interpretability research. My first-author work, [SAGE](https://aclanthology.org/2026.eacl-industry.37/) (EACL 2026, Industry Track), uses LLM agents to propose, test, and refine explanations of sparse autoencoder features. I also study recommender systems and am currently exploring diffusion models for slate recommendation.
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+Before my research internships, I spent over two years as a machine learning engineer at the Zhejiang Provincial Key Laboratory for Digital Medical Diagnostics, developing algorithms for flow cytometry analysis and an LLM-based biomedical research agent. This experience strengthened my interest in understanding model behavior in practical settings.
+
+I received my M.S. in Software Engineering and B.S. in Biomedical Engineering from Southwest University of Science and Technology.
+
+**I am applying for Ph.D. programs starting in Fall 2027.** Please feel free to reach out by [email](mailto:liuliujiujiu05@gmail.com).
