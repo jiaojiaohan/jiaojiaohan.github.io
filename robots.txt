@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://jiujiubuhejiu.github.io/jiaojiaohan.github.io/sitemap.xml
+Sitemap: https://jiaojiaohan.github.io/sitemap.xml
